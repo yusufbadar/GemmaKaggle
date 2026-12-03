@@ -34,3 +34,7 @@ smoke/
 
 # Local validation logs
 final/submit/*.log
+
+# Raw agent output dumps and the unreviewed literature survey
+research/wf/*.json
+research/deep/

@@ -27,7 +27,7 @@ ALLOWED_MODEL_NAMES = frozenset(
         "gemma-4-e2b-it-qat-w4a16-ct",
     }
 )
-TASKS = Path("/Users/yusufbadar/Kaggle Gemma/comp/tasks.jsonl")
+TASKS = Path(__file__).resolve().parents[1] / "comp" / "tasks.jsonl"
 FAILS: list[str] = []
 WARNS: list[str] = []
 

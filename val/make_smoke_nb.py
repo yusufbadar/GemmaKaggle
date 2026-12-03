@@ -7,10 +7,12 @@ Usage: make_smoke_nb.py <out_dir> <slug> <guard_minutes> <bundle_name>=<bundle_d
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/yusufbadar/Kaggle Gemma")
+ROOT = Path(__file__).resolve().parents[1]
+KAGGLE_USER = os.environ["KAGGLE_USERNAME"]
 STARTER = ROOT / "kernels/ryanholbrook_getting-started-gemma-4-developer-agent/getting-started-gemma-4-developer-agent.ipynb"
 
 TASK_IDS = [
@@ -188,7 +190,7 @@ print('total kernel seconds', round(time.time() - T_KERNEL_START))
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / f"{slug}.ipynb").write_text(json.dumps(nb, indent=1))
     meta = {
-        "id": f"yusufbadar/{slug}",
+        "id": f"{KAGGLE_USER}/{slug}",
         "title": slug,
         "code_file": f"{slug}.ipynb",
         "language": "python",

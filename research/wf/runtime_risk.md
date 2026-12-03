@@ -1,7 +1,7 @@
 # Task profile and 12-hour runtime risk
 
 Scripts (scratch, not part of any bundle):
-`/private/tmp/claude-501/-Users-yusufbadar-Kaggle-Gemma/3edb665c-6ed7-454a-8a81-55196203e309/scratchpad/rt/`
+`<scratch>/rt/`
 `profile.py` (task profile), `describe_runs.py`, `levers.py`, `simulate_runtime_risk.py` (simulation), `sim_out.txt` (raw output).
 Nothing under research/ or candidates/ was executed; it was only parsed as data.
 

@@ -170,7 +170,7 @@ def main() -> int:
     tr = sec.get("max_turns", sec.get("max_llm_calls"))
     limits, gen = build_submission_limits()
     cfg = EvalConfig(
-        tasks_path=Path("/Users/yusufbadar/Kaggle Gemma/comp/tasks.jsonl"),
+        tasks_path=Path(__file__).resolve().parents[1] / "comp" / "tasks.jsonl",
         snapshots_dir=Path("/nonexistent"),
         results_dir=Path(tempfile.mkdtemp(prefix="dryres_")),
         submission_dir=sub,

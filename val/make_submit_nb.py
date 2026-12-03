@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -45,7 +46,7 @@ print("wrote", out, len(DATA), "bytes", names)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / f"{slug}.ipynb").write_text(json.dumps(nb, indent=1))
     meta = {
-        "id": f"yusufbadar/{slug}",
+        "id": f"{os.environ['KAGGLE_USERNAME']}/{slug}",
         "title": slug,
         "code_file": f"{slug}.ipynb",
         "language": "python",

@@ -3,7 +3,7 @@
 # Validates with the real compiler, builds a deterministic submission.zip, re-validates the
 # extracted zip, and runs the three mock dry runs through the real agent loop.
 set -u
-ROOT="/Users/yusufbadar/Kaggle Gemma"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="$ROOT/val/.venv/bin/python"
 B="$1"; OUT="$2"
 mkdir -p "$OUT"

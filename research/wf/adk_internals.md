@@ -4,7 +4,7 @@ Source-code findings (ADK 1.36.1 + installed swegemma/adk_submission/adk_eval_co
 where marked EMPIRICAL by a scripted mock-vLLM run through the real `run_agent_sandbox` loop
 (modified copy of `val/dryrun.py`, bundle `candidates/budget_fit_v5_c9829b6a`).
 
-Abbreviations: `SP` = `/Users/yusufbadar/Kaggle Gemma/val/.venv/lib/python3.12/site-packages`.
+Abbreviations: `SP` = `val/.venv/lib/python3.12/site-packages`.
 `AR` = `SP/swegemma/harness/agent_runner.py`. `CMP` = `SP/google/adk/apps/compaction.py`.
 `LL` = `SP/google/adk/models/lite_llm.py`. `CT` = `SP/google/adk/flows/llm_flows/contents.py`.
 

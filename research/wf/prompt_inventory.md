@@ -1,10 +1,10 @@
 # Prompt technique inventory vs. harness contract
 
-Scope: 10 public bundles under `/Users/yusufbadar/Kaggle Gemma/candidates/`, checked against the real harness source in
-`/Users/yusufbadar/Kaggle Gemma/val/.venv/lib/python3.12/site-packages/swegemma/` (agent_runner.py, tools/*.py, context.py, budget.py),
-ADK 1.36.1 `google/adk/utils/instructions_utils.py`, and `/Users/yusufbadar/Kaggle Gemma/comp/HARNESS_README.md`.
+Scope: 10 public bundles under `candidates/`, checked against the real harness source in
+`val/.venv/lib/python3.12/site-packages/swegemma/` (agent_runner.py, tools/*.py, context.py, budget.py),
+ADK 1.36.1 `google/adk/utils/instructions_utils.py`, and `comp/HARNESS_README.md`.
 Nothing under candidates/ or research/ was executed. The only code run was the real `build_agent_prompt()` with a fake task/config
-(script: `/private/tmp/claude-501/-Users-yusufbadar-Kaggle-Gemma/3edb665c-6ed7-454a-8a81-55196203e309/scratchpad/cmp_prompt.py`).
+(script: `<scratch>/cmp_prompt.py`).
 
 Abbreviations: BF5 = budget_fit_v5_c9829b6a, CAV3 = caveman_thinking_v3_a3084832, BLV = bliver_022, SA8 = superagent_v8_9f8886a9,
 FX2 = flexo_v2, GR24 = gemmaruns_v24_lb024_single_draw, FXS = flexo_short, HIT = hitarth_guide, PS11 = patchsmith_v11, MH = matterhorn_superagent.
