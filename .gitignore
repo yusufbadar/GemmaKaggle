@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+val/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Scratch
+val/tmp_sample/
+final/_test_*/
+final/out/
+final/*_out/
+
+# Competition data and harness wheels (not redistributable)
+comp/
+pages/
+wheelhouse/
+*.whl
+
+# Third-party material downloaded for research
+kernels/
+skills_ref/
+candidates/*
+!candidates/design_*/
+research/*
+!research/wf/
+!research/deep/
+research/deep/*
+!research/deep/REPORT.md
+!research/deep/notes/
+
+# Generated test notebooks, raw logs and traces (contain task text)
+smoke/
+
+# Local validation logs
+final/submit/*.log
